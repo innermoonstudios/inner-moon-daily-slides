@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-09",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-09.json",
+ "caption": "The Moon flirts with Jupiter this afternoon.\n\nThe Moon is in Sagittarius, trines Jupiter this afternoon and moves into Capricorn tonight. Mercury squares Mars today, and Venus squares Pluto this afternoon. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Wed · Waxing crescent · Sagittarius season",
+   "headline": "The Moon flirts with Jupiter this afternoon.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon is in your house of deep bonds. This afternoon Venus, your ruler, squares Pluto, a tense angle: go gently.",
+   "question": "What am I ready to share more honestly?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon lights your home zone. Today Mercury, your ruler, squares Mars in your sign, a tense angle: pause, then reply.",
+   "question": "Where could I slow down and listen first?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon rests in your quiet zone, then moves into your sign tonight. Let today be soft, then step into your glow.",
+   "question": "What wants a quiet goodbye before I begin?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Earth friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

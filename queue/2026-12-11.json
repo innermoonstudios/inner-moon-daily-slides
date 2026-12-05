@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-11",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-11.json",
+ "caption": "Mercury sends Saturn a friendly wink today.\n\nThe Moon is in Capricorn all day, and Mercury sends Saturn a friendly trine today. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Fri · Waxing crescent · Sagittarius season",
+   "headline": "Mercury sends Saturn a friendly wink today.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, is in your partnership house, across from your sign. Meet your person halfway this Friday.",
+   "question": "What does my favorite person need from me?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon lights your house of words, and Venus is in your sign. Mercury trines Saturn today: make honest plans.",
+   "question": "What promise do I want to make to myself?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon visits your friendship house. Gather your people tonight and dream out loud together.",
+   "question": "Who helps me dream bigger?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Water friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

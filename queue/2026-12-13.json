@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-13",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-13.json",
+ "caption": "The Moon and Mercury pass notes today.\n\nThe Moon is in Aquarius all day. Overnight she squared Venus and sextiled Saturn, and today she sends Mercury a friendly sextile. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sun · Waxing crescent · Sagittarius season",
+   "headline": "The Moon and Mercury pass notes today.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon lights your career house. Overnight she squared Venus, your ruler, a tense angle: be gentle with your goals.",
+   "question": "What goal deserves a kinder timeline?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon tends your house of routines. Today she sends Mercury, your ruler, a friendly sextile: plan a sweeter week.",
+   "question": "Which routine could use a little sparkle?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon visits your house of values. Overnight she sent Saturn, your ruler, a friendly sextile: count your blessings.",
+   "question": "What do I already have that feels like enough?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your Sunday reset.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

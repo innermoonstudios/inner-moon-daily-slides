@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-10",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-10.json",
+ "caption": "Saturn finally turns direct this evening.\n\nThe Moon is in Capricorn all day. She trines Mars and squares Saturn today, and Saturn turns direct this evening, meaning it stops seeming to move backward. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Thu · Waxing crescent · Sagittarius season",
+   "headline": "Saturn finally turns direct this evening.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon visits your house of deep bonds. Today she sends Mars a friendly trine: say the brave, kind thing.",
+   "question": "What brave thing am I ready to say kindly?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon lights your home zone. Overnight she sent Venus, your ruler, a friendly sextile: make your space feel lovely.",
+   "question": "What would make my home feel like a hug?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon drifts through your quiet zone. This evening Saturn turns direct, so it stops seeming to move backward.",
+   "question": "Which plan feels ready to move forward?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Air friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

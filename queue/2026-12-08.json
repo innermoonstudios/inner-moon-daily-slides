@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-08",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-08.json",
+ "caption": "A New Moon in Sagittarius arrives tonight.\n\nThe New Moon arrives in Sagittarius tonight. Overnight the Moon sent Saturn a friendly trine, and this afternoon Mercury sends Pluto a friendly sextile. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Tue · New Moon · Sagittarius season",
+   "headline": "A New Moon in Sagittarius arrives tonight.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "Tonight's New Moon lands in your house of travel and big ideas. Overnight the Moon sent Saturn, in your sign, a friendly trine.",
+   "question": "What adventure would I love to say yes to?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "Tonight's New Moon lights your house of joy and romance. Jupiter is in your sign: set an intention to play more boldly.",
+   "question": "What would delight look like for me this month?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "Tonight's New Moon is in your sign, and so are the Sun and Mercury. A fresh start: write your wish down, boldly.",
+   "question": "What fresh start am I ready to call in?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for New Moon night.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}
