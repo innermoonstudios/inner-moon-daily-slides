@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-17.json",
+ "caption": "The Moon struts into Aries this morning.\n\nThe First Quarter Moon arrived overnight in Pisces. The Moon moves into Aries this morning, meets Neptune this afternoon and sextiles Uranus and Pluto later this afternoon. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Thu · First Quarter · Sagittarius season",
+   "headline": "The Moon struts into Aries this morning.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon moves into your quiet zone this morning and meets Neptune this afternoon. Let your dreams speak softly.",
+   "question": "What is my intuition whispering lately?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon enters your house of deep bonds this morning. Mars is in your sign: be brave about what you need.",
+   "question": "What do I need that I haven't asked for yet?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon moves into your home zone this morning. This afternoon she sends Pluto a friendly sextile: clear a corner.",
+   "question": "What could I let go of to feel lighter at home?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Earth friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

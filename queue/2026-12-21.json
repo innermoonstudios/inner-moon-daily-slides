@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-21.json",
+ "caption": "The Sun slips into Capricorn this afternoon.\n\nThe Moon is in Taurus by day and squares Jupiter this afternoon. The Sun enters Capricorn this afternoon, and the Moon moves into Gemini this evening. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Mon · Waxing gibbous · Sagittarius season",
+   "headline": "The Sun slips into Capricorn this afternoon.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon is in your sign until this evening. This afternoon she squares Jupiter, a tense angle: say yes only where you mean it.",
+   "question": "Where am I saying yes when I mean maybe?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon lights your house of travel and big ideas. Mars is in your sign: take one bold step toward a dream.",
+   "question": "What first step would make my dream feel real?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon visits your house of joy and romance. This afternoon the Sun moves into your sign: let yourself shine.",
+   "question": "How do I want to celebrate myself this season?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Capricorn friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

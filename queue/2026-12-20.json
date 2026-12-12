@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-20",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-20.json",
+ "caption": "The Moon and Venus lock eyes this afternoon.\n\nThe Moon is in Taurus all day. She trined Mars overnight and opposes Venus this afternoon. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sun · Waxing gibbous · Sagittarius season",
+   "headline": "The Moon and Venus lock eyes this afternoon.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon lights your house of values. Saturn and Neptune are in your sign: make room for what feels steady and true.",
+   "question": "What feels steady and true for me right now?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon lights your career house. This afternoon she opposes Venus, a push-pull angle: balance work and play.",
+   "question": "Where could I make more room for play?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon tends your house of routines. Overnight she sent Mars a friendly trine: tidy one task today.",
+   "question": "Which small task would make tomorrow easier?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for a slow Sunday.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

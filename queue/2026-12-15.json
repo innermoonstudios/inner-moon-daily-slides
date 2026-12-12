@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-15",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-15.json",
+ "caption": "The Moon blows Venus a kiss this afternoon.\n\nThe Moon is in Pisces all day. She squared Uranus overnight, opposes Mars this afternoon and trines Venus later this afternoon. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Tue · Waxing crescent · Sagittarius season",
+   "headline": "The Moon blows Venus a kiss this afternoon.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, swims through your house of travel and big ideas. This afternoon she trines Venus: dream sweetly.",
+   "question": "Where would my heart love to wander next?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon lights your house of joy and romance. This afternoon she sends Venus, in your sign, a friendly trine.",
+   "question": "What would make today feel a little romantic?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon is in your sign. This afternoon she opposes Mars, a push-pull angle: invite others to meet you halfway.",
+   "question": "Who could I let help me today?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Pisces friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

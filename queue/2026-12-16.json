@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-16",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-16.json",
+ "caption": "The Moon is daydreaming in Pisces today.\n\nThe Moon is in Pisces all day, and she squared Mercury overnight. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Wed · Waxing crescent · Sagittarius season",
+   "headline": "The Moon is daydreaming in Pisces today.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon drifts through your quiet zone. Saturn and Neptune are both in your sign: rest is part of the plan.",
+   "question": "What would real rest look like for me today?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon visits your house of deep bonds. Jupiter, in your sign, is retrograde, so it seems to drift backward.",
+   "question": "Which connection am I ready to deepen?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon lights your home zone. Overnight she squared Mercury, in your sign, a tense angle: talk it through softly.",
+   "question": "What conversation at home wants a gentler tone?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your next quiet night.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

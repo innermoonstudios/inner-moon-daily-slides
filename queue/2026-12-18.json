@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-18",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-18.json",
+ "caption": "The Sun and Jupiter share a golden smile today.\n\nThe Moon is in Aries all day and met Saturn overnight. The Sun trines Jupiter this afternoon, and the Moon trines Mercury tonight. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Fri · Waxing gibbous · Sagittarius season",
+   "headline": "The Sun and Jupiter share a golden smile today.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon visits your friendship house. Tonight she sends Mercury, your ruler, a friendly trine: text the fun group chat.",
+   "question": "Who always makes me laugh, and when did I last say so?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon is in your partnership house, across from your sign. Overnight she met Saturn: talk about what lasts.",
+   "question": "What do I want to build with the people I love?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon lights your house of words. This afternoon the Sun trines Jupiter, a friendly angle: speak up generously.",
+   "question": "What compliment have I been keeping to myself?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Gemini friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

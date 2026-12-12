@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-19",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-19.json",
+ "caption": "The Sun and Moon trade compliments this morning.\n\nThe Moon trines Jupiter and the Sun this morning, moves from Aries into Taurus this afternoon and squares Pluto tonight. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sat · Waxing gibbous · Sagittarius season",
+   "headline": "The Sun and Moon trade compliments this morning.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, lights your career house. This morning she trines Jupiter and the Sun: aim high, kindly.",
+   "question": "What goal would I love to say out loud?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon tends your house of routines. Venus is in your sign: make today's to-do list a little more lovely.",
+   "question": "Which small ritual makes my day feel special?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon visits your house of values, then moves into Taurus this afternoon. Notice what feels like real treasure.",
+   "question": "What in my life already feels like treasure?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Water friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}
