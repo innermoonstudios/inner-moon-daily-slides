@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-26",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-26.json",
+ "caption": "The Moon and Venus have a little spat tonight.\n\nThe Moon is in Leo all day and trined Saturn early this morning. Mercury squares Neptune this afternoon, and the Moon squares Venus tonight. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sat · Waning gibbous · Capricorn season",
+   "headline": "The Moon and Venus have a little spat tonight.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon lights your house of words. This afternoon Mercury, your ruler, squares Neptune, a tense angle: double-check plans.",
+   "question": "Which plan could use a second look?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon visits your friendship house. Tonight she squares Venus, your ruler, a tense angle: give your friends grace.",
+   "question": "Where could I offer someone a little grace?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon is in your partnership house, across from your sign. Early this morning she trined Saturn: love that feels steady.",
+   "question": "What makes me feel steady in a relationship?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your next cozy night.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

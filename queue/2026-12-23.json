@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-23.json",
+ "caption": "Full Moon in Cancer tonight, and she's glowing.\n\nThe Moon is in Gemini by day and opposes Mercury late this morning. She moves into Cancer this afternoon, and the Full Moon arrives in Cancer tonight. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Wed · Full Moon · Capricorn season",
+   "headline": "Full Moon in Cancer tonight, and she's glowing.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon moves into your sign this afternoon, and the Full Moon arrives there tonight. Honor how far you've come.",
+   "question": "What have I grown into this year?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon starts in your house of deep bonds. Tonight's Full Moon lands in Cancer, a fellow Water sign: feel it all, gently.",
+   "question": "Who do I feel safest being fully myself with?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon starts in your home zone. This afternoon Mercury trines Jupiter, a friendly angle: share good news at home.",
+   "question": "What good news am I ready to share?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your Full Moon journal.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

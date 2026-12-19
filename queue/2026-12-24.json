@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-24",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-24.json",
+ "caption": "The Moon sends Venus a love note tonight.\n\nThe Moon is in Cancer all day. Early this morning she squared Saturn and sextiled Mars, and tonight she trines Venus. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Thu · Waning gibbous · Capricorn season",
+   "headline": "The Moon sends Venus a love note tonight.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon tends your home zone. Early this morning she squared Saturn, in your sign, a tense angle: go easy on yourself.",
+   "question": "Where could I go easier on myself tonight?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon drifts through your quiet zone. Jupiter, in your sign, is retrograde, so it seems to move backward: reflect.",
+   "question": "What has this year taught me about myself?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon visits your house of deep bonds. Tonight she trines Venus, a sweet angle: let someone close spoil you a little.",
+   "question": "Who would I love to feel closer to?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Sagittarius friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

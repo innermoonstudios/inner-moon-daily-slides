@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-27",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-27.json",
+ "caption": "The Moon cozies up to Jupiter today.\n\nThe Moon is in Leo by day and meets Jupiter late this morning. She moves into Virgo this evening and squares Uranus tonight. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sun · Waning gibbous · Capricorn season",
+   "headline": "The Moon cozies up to Jupiter today.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, lights your house of values. Late this morning she meets Jupiter: count your blessings, big and small.",
+   "question": "Which blessing do I overlook most often?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon lights your career house and meets Jupiter there today. Venus is in your sign: dream big, sweetly.",
+   "question": "What legacy would I love to start building?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon tends your house of routines by day, then moves into Virgo, your opposite sign, this evening. Let someone meet you.",
+   "question": "Who balances me out in the best way?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Cancer friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

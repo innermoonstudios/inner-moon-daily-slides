@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-25.json",
+ "caption": "Mercury pulls up a chair in Capricorn today.\n\nThe Moon is in Cancer by day. Mercury enters Capricorn and the Moon moves into Leo this afternoon, and tonight she opposes Pluto. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Fri · Waning gibbous · Capricorn season",
+   "headline": "Mercury pulls up a chair in Capricorn today.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon lights your house of words until this afternoon. Say the warm thing out loud while she's there.",
+   "question": "What kind words do I want someone to hear today?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon visits your friendship house by day. Mars is in your sign: be the one who gathers everyone.",
+   "question": "Who would light up if I reached out today?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon lights your partnership house by day. This afternoon Mercury moves into your sign: say what you mean.",
+   "question": "What do I want to say more clearly this season?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Virgo friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

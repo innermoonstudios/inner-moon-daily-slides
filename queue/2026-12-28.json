@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-28",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-28.json",
+ "caption": "The Moon and Mars join forces today.\n\nThe Moon is in Virgo all day. The Sun trined her overnight, and she meets Mars today. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Mon · Waning gibbous · Capricorn season",
+   "headline": "The Moon and Mars join forces today.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon meets Mars, your ruler, today in your house of routines. Pick one task and give it your full sparkle.",
+   "question": "Which task would feel great to finish today?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon lights your house of values. Jupiter, in your sign, is retrograde: revisit what truly matters to you.",
+   "question": "What do I value more now than a year ago?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon visits your career house. Overnight the Sun sent her a friendly trine: let your work feel lighter.",
+   "question": "Where could I let work feel a little lighter?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Aries friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

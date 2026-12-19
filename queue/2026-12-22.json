@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-22",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-22.json",
+ "caption": "The Moon is holding court in Gemini today.\n\nThe Moon is in Gemini all day. Early this morning she sextiled Saturn and squared Mars. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Tue · Waxing gibbous · Capricorn season",
+   "headline": "The Moon is holding court in Gemini today.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon is in your sign all day. Early this morning she squared Mars, a tense angle: lead with patience.",
+   "question": "Where could a little patience open a door?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon lights your house of travel and big ideas. Early this morning she sextiled Saturn, a friendly angle: make a plan.",
+   "question": "Which big idea deserves a real plan?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon visits your house of joy and romance. Pluto is in your sign: let yourself want what you want.",
+   "question": "What would I do purely for the joy of it?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Libra friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}
