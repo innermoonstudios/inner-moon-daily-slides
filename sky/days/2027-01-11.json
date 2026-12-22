@@ -1,0 +1,162 @@
+{
+ "date": "2027-01-11",
+ "tz": "America/New_York",
+ "positions": {
+  "Sun": {
+   "sign": "Capricorn",
+   "degree": 21.24,
+   "retrograde": false,
+   "sign_start": "Capricorn",
+   "sign_end": "Capricorn",
+   "signs_today": [
+    "Capricorn"
+   ]
+  },
+  "Moon": {
+   "sign": "Pisces",
+   "degree": 3.22,
+   "retrograde": false,
+   "sign_start": "Aquarius",
+   "sign_end": "Pisces",
+   "signs_today": [
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  "Mercury": {
+   "sign": "Capricorn",
+   "degree": 27.42,
+   "retrograde": false,
+   "sign_start": "Capricorn",
+   "sign_end": "Capricorn",
+   "signs_today": [
+    "Capricorn"
+   ]
+  },
+  "Venus": {
+   "sign": "Sagittarius",
+   "degree": 4.57,
+   "retrograde": false,
+   "sign_start": "Sagittarius",
+   "sign_end": "Sagittarius",
+   "signs_today": [
+    "Sagittarius"
+   ]
+  },
+  "Mars": {
+   "sign": "Virgo",
+   "degree": 10.42,
+   "retrograde": true,
+   "sign_start": "Virgo",
+   "sign_end": "Virgo",
+   "signs_today": [
+    "Virgo"
+   ]
+  },
+  "Jupiter": {
+   "sign": "Leo",
+   "degree": 25.63,
+   "retrograde": true,
+   "sign_start": "Leo",
+   "sign_end": "Leo",
+   "signs_today": [
+    "Leo"
+   ]
+  },
+  "Saturn": {
+   "sign": "Aries",
+   "degree": 8.83,
+   "retrograde": false,
+   "sign_start": "Aries",
+   "sign_end": "Aries",
+   "signs_today": [
+    "Aries"
+   ]
+  },
+  "Uranus": {
+   "sign": "Gemini",
+   "degree": 2.01,
+   "retrograde": true,
+   "sign_start": "Gemini",
+   "sign_end": "Gemini",
+   "signs_today": [
+    "Gemini"
+   ]
+  },
+  "Neptune": {
+   "sign": "Aries",
+   "degree": 1.87,
+   "retrograde": false,
+   "sign_start": "Aries",
+   "sign_end": "Aries",
+   "signs_today": [
+    "Aries"
+   ]
+  },
+  "Pluto": {
+   "sign": "Aquarius",
+   "degree": 4.68,
+   "retrograde": false,
+   "sign_start": "Aquarius",
+   "sign_end": "Aquarius",
+   "signs_today": [
+    "Aquarius"
+   ]
+  }
+ },
+ "ingresses": [
+  {
+   "body": "Moon",
+   "sign": "Pisces",
+   "from": "Aquarius",
+   "utc": "2027-01-11T10:35:43.174951+00:00"
+  }
+ ],
+ "stations": [],
+ "aspects": [
+  {
+   "a": "Moon",
+   "aspect": "square",
+   "b": "Venus",
+   "utc": "2027-01-11T19:56:29.955295+00:00"
+  },
+  {
+   "a": "Moon",
+   "aspect": "square",
+   "b": "Uranus",
+   "utc": "2027-01-11T14:36:26.673723+00:00"
+  },
+  {
+   "a": "Venus",
+   "aspect": "sextile",
+   "b": "Pluto",
+   "utc": "2027-01-11T19:22:58.971051+00:00"
+  }
+ ],
+ "lunar_event": null,
+ "moon": {
+  "illumination": 13,
+  "waxing": true,
+  "phase": "Waxing Crescent"
+ },
+ "phase_label": "Waxing crescent",
+ "moon_house_by_sign": {
+  "Aries": 12,
+  "Taurus": 11,
+  "Gemini": 10,
+  "Cancer": 9,
+  "Leo": 8,
+  "Virgo": 7,
+  "Libra": 6,
+  "Scorpio": 5,
+  "Sagittarius": 4,
+  "Capricorn": 3,
+  "Aquarius": 2,
+  "Pisces": 1
+ },
+ "retrograde": [
+  "Mars",
+  "Jupiter",
+  "Uranus"
+ ]
+}
