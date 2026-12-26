@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-01",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-01.json",
+ "caption": "The Sun and Mercury put their heads together today.\n\nThe Moon slipped into Scorpio overnight. The Sun meets Mercury today, and the Moon squares Pluto this afternoon. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Fri · Waning crescent · Capricorn season",
+   "headline": "The Sun and Mercury put their heads together today.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon moved into your house of deep bonds overnight. Saturn is in your sign: trust grows slowly, and that's okay.",
+   "question": "Who has earned more of my trust lately?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon settles into your home zone. Jupiter is retrograde in your sign, so it seems to move backward: begin softly.",
+   "question": "What would make home feel like my favorite place?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon drifts into your quiet zone. Today the Sun and Mercury meet: make space for a still moment and listen.",
+   "question": "What do I hear when I finally get quiet?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Leo friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

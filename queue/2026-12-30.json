@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-30",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-30.json",
+ "caption": "The Moon is weighing her options in Libra today.\n\nThe Moon is in Libra all day, and the Last Quarter Moon arrives this afternoon. Mercury squares Saturn this evening. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Wed · Last Quarter Moon · Capricorn season",
+   "headline": "The Moon is weighing her options in Libra today.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon lights your house of joy and romance. This afternoon's Last Quarter Moon asks a sweet question: what still feels fun?",
+   "question": "Which hobby still makes me lose track of time?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon is in your sign all day, and the Last Quarter Moon lands there this afternoon. Release what feels out of balance.",
+   "question": "What could I set down to feel more like myself?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon visits your house of big ideas. Early this morning she trined Pluto, in your sign, an easy angle: let old beliefs go.",
+   "question": "Which belief have I quietly outgrown?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your next release ritual.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

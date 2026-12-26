@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-02",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-02.json",
+ "caption": "The Moon was busy flirting while you slept.\n\nThe Moon is in Scorpio all day. Overnight she sextiled Mars, the Sun and Mercury. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sat · Waning crescent · Capricorn season",
+   "headline": "The Moon was busy flirting while you slept.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon is in your partnership house, across from your sign. Venus, your ruler, is there too: let love feel easy.",
+   "question": "What does easy love look like for me?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon lights your house of words. Overnight she sextiled Mars, in your sign, a friendly angle: speak up, kindly.",
+   "question": "What have I been meaning to say?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon visits your friendship house. Overnight she sextiled the Sun and Mercury, both in your sign: reach out.",
+   "question": "Which friend do I want to know better this year?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for a slow Saturday.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

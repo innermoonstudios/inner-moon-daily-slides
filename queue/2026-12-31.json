@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-31",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-31.json",
+ "caption": "The Moon saves a sweet toast for Jupiter tonight.\n\nThe Moon is in Libra all day. The Sun trined Mars early this morning, Mercury trines Mars this evening, and the Moon sextiles Jupiter tonight. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Thu · Waning crescent · Capricorn season",
+   "headline": "The Moon saves a sweet toast for Jupiter tonight.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, tends your home zone. Tonight she sextiles Jupiter, a friendly angle: let home feel generous.",
+   "question": "What makes my home feel like a warm hug?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon drifts through your quiet zone. Venus is in your sign: close the year with tenderness toward yourself.",
+   "question": "Which part of me deserves a little more tenderness?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon visits your house of deep bonds. This evening Mercury trines Mars, an easy angle: say the heartfelt thing.",
+   "question": "Who do I want beside me as the new year begins?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Pisces friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

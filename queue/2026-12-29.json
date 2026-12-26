@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-29",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2026-12-29.json",
+ "caption": "The Moon flirted with Venus before breakfast.\n\nThe Moon is in Virgo by day and sextiled Venus early this morning. The Sun squares Saturn this evening, and the Moon moves into Libra tonight. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Tue · Waning gibbous · Capricorn season",
+   "headline": "The Moon flirted with Venus before breakfast.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon lights your house of joy and play. Early this morning she sextiled Venus, your ruler, a sweet angle: make something lovely.",
+   "question": "What could I create just because it delights me?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon is in your sign until tonight, and Mars is there too. Pour your energy into one thing that feels like you.",
+   "question": "Where do I want to spend my energy this week?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon visits your house of big ideas. This evening the Sun, in your sign, squares Saturn, a tense angle: pace yourself.",
+   "question": "What am I curious to learn next?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Taurus friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

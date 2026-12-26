@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-03",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-03.json",
+ "caption": "The Moon meets Venus for morning coffee.\n\nThe Moon is in Scorpio by day and meets Venus this morning. Venus squares Jupiter this afternoon, and the Moon moves into Sagittarius later this afternoon. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sun · Waning crescent · Capricorn season",
+   "headline": "The Moon meets Venus for morning coffee.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon tends your house of routines by day. This morning she meets Venus: make your Sunday chores feel pretty.",
+   "question": "Which daily habit could feel more like self-care?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon lights your house of values by day. This morning she meets Venus, your ruler: honor what you treasure.",
+   "question": "What do I treasure that money can't buy?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon visits your career house by day. Venus squares Jupiter this afternoon, a tense angle: dream big, plan small.",
+   "question": "Which goal deserves one small step this week?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Aquarius friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}
