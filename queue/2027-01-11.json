@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-11",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-11.json",
+ "caption": "The Moon drifted into dreamy Pisces before dawn.\n\nThe Moon moved into Pisces early this morning. She squares Uranus this morning, and Venus sextiles Pluto this afternoon. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Mon · Waxing crescent · Capricorn season",
+   "headline": "The Moon drifted into dreamy Pisces before dawn.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "The Moon lights your career house. This morning she squares Uranus, in your sign, a tense angle: stay flexible.",
+   "question": "Where could a surprise turn into a good idea?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "The Moon tends your house of routines. This afternoon she squares Venus, your ruler: trade one chore for a kind pause.",
+   "question": "What small ritual would make my Monday softer?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "The Moon visits your house of values. This afternoon Venus sextiles Pluto, in your sign, a friendly angle: treasure you.",
+   "question": "What about me am I learning to treasure?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your Monday reset.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

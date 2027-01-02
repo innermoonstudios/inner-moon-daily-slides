@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-07",
+ "element": "Air",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-07.json",
+ "caption": "New Moon in Capricorn, and she's taking wishes.\n\nVenus moved into Sagittarius overnight, and the New Moon arrives in Capricorn this afternoon. Swipe for Gemini, Libra and Aquarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Air friend. 🌙\n\n#airsigns #gemini #libra #aquarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Thu · New Moon · Capricorn season",
+   "headline": "New Moon in Capricorn, and she's taking wishes.",
+   "sub": "Today's sky for the Air signs"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Gemini",
+   "body": "This afternoon's New Moon lands in your house of deep bonds. Set an intention around trust and sharing.",
+   "question": "What kind of closeness am I ready to invite in?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Libra",
+   "body": "This afternoon's New Moon lands in your home zone. Venus, your ruler, moved into Sagittarius overnight: invite warmth in.",
+   "question": "What intention do I want to plant at home?"
+  },
+  {
+   "template": "sign",
+   "element": "Air",
+   "sign": "Aquarius",
+   "body": "This afternoon's New Moon lands in your quiet zone. Pluto is in your sign: whisper your wish before you share it.",
+   "question": "What do I want to call in, just for me?"
+  },
+  {
+   "template": "cta",
+   "headline": "Save this for your New Moon journal.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

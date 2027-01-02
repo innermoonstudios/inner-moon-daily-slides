@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-05",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-05.json",
+ "caption": "The Moon winks at Jupiter tonight.\n\nThe Moon is in Sagittarius all day, and she trines Jupiter tonight. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Tue · Waning crescent · Capricorn season",
+   "headline": "The Moon winks at Jupiter tonight.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon visits your house of travel and big ideas. Saturn is in your sign: dream wide, then take one steady step.",
+   "question": "Where in the world is my curiosity pulling me?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon lights your house of joy and romance. Tonight she trines Jupiter, in your sign, an easy angle: let yourself play.",
+   "question": "What would make tonight feel like a celebration?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon is in your sign all day. Tonight she trines Jupiter, your ruler, an easy angle: say yes to a little joy.",
+   "question": "What lights me up when I stop overthinking?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Sagittarius friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

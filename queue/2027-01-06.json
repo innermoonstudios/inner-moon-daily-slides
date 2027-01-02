@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-06",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-06.json",
+ "caption": "The Moon slipped into Capricorn while you slept.\n\nThe Moon moved into Capricorn overnight and squared Neptune this morning. She squares Saturn tonight. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Wed · Waning crescent · Capricorn season",
+   "headline": "The Moon slipped into Capricorn while you slept.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon moved into your house of travel and learning overnight. Pick one thing you'd love to study this year.",
+   "question": "What would I love to learn just for me?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "The Moon lights your house of joy and creativity. Mars is in your sign: pour that spark into a project you love.",
+   "question": "Which creative idea keeps tapping me on the shoulder?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon moved into your sign overnight. Tonight she squares Saturn, your ruler, a tense angle: rest counts too.",
+   "question": "Where can I let good enough be enough today?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Capricorn friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

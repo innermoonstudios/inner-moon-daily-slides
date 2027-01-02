@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-10",
+ "element": "Earth",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-10.json",
+ "caption": "Mars turned retrograde this morning, darling.\n\nMars turned retrograde in Virgo this morning, meaning it seems to move backward. The Moon is in Aquarius all day and opposes Jupiter tonight. Swipe for Taurus, Virgo and Capricorn, plus one question to journal on today.\n\nSave this for tonight, or send it to your Earth friend. 🌙\n\n#earthsigns #taurus #virgo #capricorn #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sun · Waxing crescent · Capricorn season",
+   "headline": "Mars turned retrograde this morning, darling.",
+   "sub": "Today's sky for the Earth signs"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Taurus",
+   "body": "The Moon lights your career house. Tonight she opposes Jupiter, a push-pull angle: aim high, and keep it kind.",
+   "question": "What does success feel like to me, not others?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Virgo",
+   "body": "Mars, in your sign, turned retrograde this morning, so it seems to move backward. Revisit a plan before pushing it.",
+   "question": "What am I ready to redo with fresh eyes?"
+  },
+  {
+   "template": "sign",
+   "element": "Earth",
+   "sign": "Capricorn",
+   "body": "The Moon visits your house of values. The Sun is in your sign: spend your time on what truly feeds you.",
+   "question": "What small comfort feels worth every penny?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Virgo friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

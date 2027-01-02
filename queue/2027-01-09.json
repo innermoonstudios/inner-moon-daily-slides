@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-09",
+ "element": "Fire",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-09.json",
+ "caption": "The Moon sends Saturn a sweet text this morning.\n\nThe Moon is in Aquarius all day. She met Pluto overnight and sextiles Saturn this morning. Swipe for Aries, Leo and Sagittarius, plus one question to journal on today.\n\nSave this for tonight, or send it to your Fire friend. 🌙\n\n#firesigns #aries #leo #sagittarius #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Sat · Waxing crescent · Capricorn season",
+   "headline": "The Moon sends Saturn a sweet text this morning.",
+   "sub": "Today's sky for the Fire signs"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Aries",
+   "body": "The Moon visits your friendship house. This morning she sextiles Saturn, in your sign, a friendly angle: make plans.",
+   "question": "Who could I make a standing date with?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Leo",
+   "body": "The Moon is in your partnership house, across from your sign. Jupiter is in Leo: be generous with your attention.",
+   "question": "Who could use a little more of my attention?"
+  },
+  {
+   "template": "sign",
+   "element": "Fire",
+   "sign": "Sagittarius",
+   "body": "The Moon lights your house of words. Venus is in your sign, so let your compliments flow freely today.",
+   "question": "What compliment have I been holding back?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Aries friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}

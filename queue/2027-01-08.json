@@ -1,0 +1,41 @@
+{
+ "date": "2027-01-08",
+ "element": "Water",
+ "status": "approved",
+ "sky_file": "sky/days/2027-01-08.json",
+ "caption": "The Moon has a busy social calendar tonight.\n\nThe Moon met Mercury overnight and is in Capricorn by day. She moves into Aquarius this evening, and Venus trines Neptune tonight. Swipe for Cancer, Scorpio and Pisces, plus one question to journal on today.\n\nSave this for tonight, or send it to your Water friend. 🌙\n\n#watersigns #cancer #scorpio #pisces #moonjournal",
+ "slides": [
+  {
+   "template": "hook",
+   "kicker": "Fri · Waxing crescent · Capricorn season",
+   "headline": "The Moon has a busy social calendar tonight.",
+   "sub": "Today's sky for the Water signs"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Cancer",
+   "body": "The Moon, your ruler, is in your partnership house by day. Overnight she met Mercury: say what you need, sweetly.",
+   "question": "What would I love a partner to understand about me?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Scorpio",
+   "body": "The Moon lights your house of words by day. Overnight she met Mercury, the messenger: send the note you drafted.",
+   "question": "Who deserves a thank-you note from me?"
+  },
+  {
+   "template": "sign",
+   "element": "Water",
+   "sign": "Pisces",
+   "body": "The Moon visits your friendship house by day. Tonight Venus trines Neptune, an easy angle: dream out loud with friends.",
+   "question": "Which dream would I love my friends to cheer on?"
+  },
+  {
+   "template": "cta",
+   "headline": "Send this to your Cancer friend.",
+   "sub": "Daily prompts and moon journals"
+  }
+ ]
+}
